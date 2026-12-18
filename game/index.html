@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound — Lantern Duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="table">
+  <header>
+    <h1>🏮 TIDEBOUND <span>Lantern Duel</span></h1>
+    <div id="turn">Turn 1</div>
+    <button id="mute" title="Mute (M)">🔊</button>
+  </header>
+
+  <section class="side foe-side">
+    <div id="foe-hero"></div>
+    <div id="foe-hand" aria-label="The Keeper's hand (face down)"></div>
+    <div id="foe-board" class="board" aria-label="The Keeper's creatures"></div>
+  </section>
+
+  <div id="midline">
+    <div id="banner" role="status"></div>
+    <button id="end">End Turn ⏎</button>
+  </div>
+
+  <section class="side you-side">
+    <div id="you-board" class="board" aria-label="Your creatures"></div>
+    <div class="you-row">
+      <div id="you-hero"></div>
+      <div id="log" aria-label="Duel log"></div>
+    </div>
+    <div id="hand" aria-label="Your hand"></div>
+  </section>
+
+  <footer>Click a card to play it · click a glowing creature, then a target, to attack ·
+    keys <b>1–8</b> play · <b>Enter</b> end turn · <b>Esc</b> cancel · <b>M</b> mute</footer>
+
+  <div id="overlay" class="show title">
+    <div class="panel" id="title-panel">
+      <div class="big-lantern">🏮</div>
+      <h2>TIDEBOUND</h2>
+      <p class="tag">Lantern Duel — out-light the Keeper of the shore.</p>
+      <div class="suits">
+        <span style="--c:#ff6b4a">▲ Ember</span><span style="--c:#3ec6e0">◆ Tide</span>
+        <span style="--c:#7ed957">● Grove</span><span style="--c:#b78bff">☾ Gloom</span>
+      </div>
+      <ul class="rules">
+        <li>♥ Both lanterns start at <b>20 life</b>. Snuff the Keeper's to win.</li>
+        <li>🏮 You gain a lantern each turn — spend them to play cards.</li>
+        <li>⚔ Creatures attack from next turn (<b>⚡Swift</b>: right away). <b>🛡Guard</b> must be faced first. <b>🩸Drain</b> heals you as it bites.</li>
+        <li>🦉 The Keeper announces its plan every turn — read it, counter it.</li>
+      </ul>
+      <button id="start" class="cta">▶ Light the lanterns</button>
+    </div>
+    <div class="panel" id="over-panel">
+      <h2 id="over-title">Victory</h2>
+      <p id="over-sub"></p>
+      <button id="again" class="cta">↻ Duel again</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
